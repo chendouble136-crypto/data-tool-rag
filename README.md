@@ -2,7 +2,7 @@
 
 基于 [DoubleCore智能体框架](https://github.com/chendouble136-crypto/doubleCore) 做的工具类知识库问答Agent。支持多项目接入，一个项目一份文档、一份评测题和一份向量空间。业务同学用自然语言问接入和排障，回答要带上文档 `docId`。
 
-工具范围：支持多项目接入，只要是问答类知识库都可以无缝接入，后期只需完善自己领域的若干个知识库文件以及评测题，省去当客服的时间。
+工具范围：支持多项目接入，只要是问答类知识库都可以无缝接入，后期只需完善自己领域的知识库文件以及评测题，省去当客服的时间。
 
 <img width="1502" height="754" alt="image" src="https://github.com/user-attachments/assets/97b4ecbc-e23b-481f-8cb1-efa0f07e3811" />
 
