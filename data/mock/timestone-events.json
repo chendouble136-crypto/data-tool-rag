@@ -1,0 +1,23 @@
+[
+  {
+    "eventName": "page_view",
+    "pageId": "checkout",
+    "requiredFields": ["pageId", "userId", "timestamp"],
+    "sampleRate": 1,
+    "description": "页面曝光"
+  },
+  {
+    "eventName": "button_click",
+    "pageId": "checkout",
+    "requiredFields": ["pageId", "buttonId", "timestamp"],
+    "sampleRate": 1,
+    "description": "按钮点击"
+  },
+  {
+    "eventName": "track_error",
+    "pageId": "global",
+    "requiredFields": ["errorCode", "message"],
+    "sampleRate": 1,
+    "description": "埋点上报失败"
+  }
+]

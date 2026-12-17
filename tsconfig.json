@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "$doublecoreBoot": ["../doubleCore/app/pages/boot"],
+      "$doublecoreCurl": ["../doubleCore/app/pages/common/curl"],
+      "$doublecoreUtils": ["../doubleCore/app/pages/common/utils"]
+    }
+  },
+  "include": ["app/pages/**/*"]
+}

@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+app/public/dist/
+data/trace/
+data/memory/
+data/feedback/events.jsonl
+data/eval/last-report.json
+.env
+cookies.txt
+*service-account*.json
+*.log

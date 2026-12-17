@@ -1,0 +1,20 @@
+[
+  {
+    "sessionId": "fs-demo-001",
+    "level": "error",
+    "message": "replay token expired",
+    "code": "FS_AUTH_401"
+  },
+  {
+    "sessionId": "fs-demo-001",
+    "level": "warn",
+    "message": "bundle chunk load retry",
+    "code": "FS_CHUNK_RETRY"
+  },
+  {
+    "sessionId": "fs-demo-002",
+    "level": "error",
+    "message": "player iframe blocked by CSP",
+    "code": "FS_CSP"
+  }
+]

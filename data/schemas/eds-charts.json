@@ -1,0 +1,24 @@
+{
+  "LineChart": {
+    "version": "3.2.0",
+    "docId": "eds-charts-line-v3",
+    "props": {
+      "data": { "type": "array", "required": true, "description": "系列数据" },
+      "xField": { "type": "string", "required": true },
+      "yField": { "type": "string", "required": true },
+      "yAxis": {
+        "type": "object",
+        "description": "见 ECharts yAxis；支持 min/max/splitNumber"
+      },
+      "smooth": { "type": "boolean", "default": false }
+    }
+  },
+  "BarChart": {
+    "version": "3.2.0",
+    "docId": "eds-charts-bar-v3",
+    "props": {
+      "data": { "type": "array", "required": true },
+      "stack": { "type": "boolean", "default": false }
+    }
+  }
+}
