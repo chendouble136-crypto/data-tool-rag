@@ -1,6 +1,6 @@
 # Data Tool RAG
 
-给 Data Product 前端工具做的知识库问答。一个项目一份文档、一份评测题和一份向量空间。业务同学用自然语言问接入和排障，回答要带上文档 `docId`。
+基于 [DoubleCore智能体框架](https://github.com/chendouble136-crypto/doubleCore) 给 Data Product 前端工具做的知识库问答。一个项目一份文档、一份评测题和一份向量空间。业务同学用自然语言问接入和排障，回答要带上文档 `docId`。
 
 工具范围：TimeStone 埋点、Fullstack 录像回放、eds-charts 组件库。
 
