@@ -3,6 +3,7 @@ import { Button, Card, Form, Input, Typography } from 'antd';
 import { useNavigate } from 'react-router-dom';
 import curl from '$doublecoreCurl';
 import { setSessionUser } from '../../common/session';
+import appIcon from '../../assets/app-icon.jpg';
 import './index.less';
 
 export default function Login() {
@@ -41,7 +42,14 @@ export default function Login() {
 
   return (
     <div className="login-page">
-      <Card className="login-card" title="Data Tool RAG">
+      <Card className="login-card" variant="borderless">
+        <div className="login-brand">
+          <img className="login-mark" src={appIcon} alt="" />
+          <Typography.Title level={3} style={{ marginTop: 0, marginBottom: 4 }}>
+            Data Tool RAG
+          </Typography.Title>
+          <Typography.Paragraph type="secondary">使用账号登录</Typography.Paragraph>
+        </div>
         <Form layout="vertical" onFinish={onFinish} autoComplete="off">
           <Form.Item
             label="账号"

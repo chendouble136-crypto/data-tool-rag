@@ -1,0 +1,80 @@
+const fontFamily = '-apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif';
+
+export const appleTheme = {
+  token: {
+    colorPrimary: '#0071e3',
+    colorInfo: '#0071e3',
+    colorSuccess: '#34c759',
+    colorWarning: '#ff9f0a',
+    colorError: '#ff3b30',
+    colorText: '#1d1d1f',
+    colorTextSecondary: '#6e6e73',
+    colorTextTertiary: '#86868b',
+    colorBgLayout: '#f5f5f7',
+    colorBgContainer: '#ffffff',
+    colorBgElevated: '#ffffff',
+    colorBorder: '#d2d2d7',
+    colorBorderSecondary: '#e8e8ed',
+    borderRadius: 12,
+    borderRadiusLG: 18,
+    borderRadiusSM: 8,
+    fontFamily,
+    fontSize: 14,
+    controlHeight: 36,
+    boxShadow: '0 8px 24px rgba(0, 0, 0, 0.06)',
+    boxShadowSecondary: '0 1px 2px rgba(0, 0, 0, 0.04)',
+  },
+  components: {
+    Button: {
+      primaryShadow: 'none',
+      defaultShadow: 'none',
+      dangerShadow: 'none',
+      borderRadius: 10,
+      controlHeight: 36,
+      fontWeight: 560,
+    },
+    Card: {
+      borderRadiusLG: 18,
+      headerFontSize: 17,
+    },
+    Input: {
+      activeShadow: '0 0 0 4px rgba(0, 113, 227, 0.16)',
+      borderRadius: 10,
+    },
+    Select: {
+      borderRadius: 10,
+    },
+    Table: {
+      headerBg: '#f5f5f7',
+      headerColor: '#6e6e73',
+      borderColor: '#e8e8ed',
+      rowHoverBg: '#f5f5f7',
+      headerBorderRadius: 12,
+    },
+    Menu: {
+      itemBg: 'transparent',
+      itemColor: '#1d1d1f',
+      itemHoverBg: 'rgba(0, 0, 0, 0.04)',
+      itemHoverColor: '#1d1d1f',
+      itemSelectedBg: '#ffffff',
+      itemSelectedColor: '#0071e3',
+      itemBorderRadius: 10,
+      iconSize: 16,
+      itemMarginInline: 8,
+      itemHeight: 38,
+    },
+    Layout: {
+      siderBg: '#f5f5f7',
+      bodyBg: '#f5f5f7',
+      headerBg: 'rgba(245, 245, 247, 0.72)',
+      headerHeight: 56,
+      headerPadding: '0 16px',
+    },
+    Modal: {
+      borderRadiusLG: 20,
+    },
+    Tag: {
+      borderRadiusSM: 980,
+    },
+  },
+};

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { Button, Layout, Menu, Select, Typography, theme } from 'antd';
+import { Button, Layout, Menu, Select } from 'antd';
 import {
   AppstoreOutlined,
   BarChartOutlined,
@@ -19,6 +19,7 @@ import curl from '$doublecoreCurl';
 import { setSessionUser, type SessionUser } from '../common/session';
 import { useCurrentProject } from '../common/project';
 import { setProjectState, type ProjectItem } from '../store/project';
+import appIcon from '../assets/app-icon.jpg';
 import './index.less';
 
 const { Header, Sider, Content } = Layout;
@@ -56,10 +57,6 @@ export default function Layouts() {
   const selectedKey = menuKey(location.pathname);
   const isAdmin = user?.role === 'admin';
   const isOwner = !isAdmin && projects.length > 0;
-
-  const {
-    token: { colorBgContainer, borderRadiusLG },
-  } = theme.useToken();
 
   const loadProjects = useCallback(() => {
     return curl({ method: 'get', url: '/api/projects' }).then((res: {
@@ -199,12 +196,22 @@ export default function Layouts() {
   ];
 
   return (
-    <Layout style={{ minHeight: '100vh' }}>
-      <Sider trigger={null} collapsible collapsed={collapsed} width={220}>
-        <div className="dtr-logo">{!collapsed ? 'Data Tool RAG' : 'DTR'}</div>
+    <Layout className="dtr-shell">
+      <Sider
+        className="dtr-sider"
+        theme="light"
+        trigger={null}
+        collapsible
+        collapsed={collapsed}
+        width={232}
+      >
+        <div className="dtr-logo">
+          <img src={appIcon} alt="" />
+          {!collapsed ? <span>Data Tool RAG</span> : null}
+        </div>
         {isAdmin || isOwner ? (
           <Menu
-            theme="dark"
+            theme="light"
             mode="inline"
             selectedKeys={[selectedKey]}
             onClick={({ key }: { key: string }) => navigate(`/${key}`)}
@@ -254,15 +261,7 @@ export default function Layouts() {
         )}
       </Sider>
       <Layout>
-        <Header
-          style={{
-            padding: '0 16px',
-            background: colorBgContainer,
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignItems: 'center',
-          }}
-        >
+        <Header className="dtr-header">
           <div className="dtr-header-main">
             <Button
               type="text"
@@ -279,23 +278,13 @@ export default function Layouts() {
             ) : null}
           </div>
           <div className="dtr-header-side">
-            <Typography.Text type="secondary">
-              {user.nickname || user.username}
-            </Typography.Text>
+            <span className="dtr-user">{user.nickname || user.username}</span>
             <Button type="link" onClick={logout}>
               退出
             </Button>
           </div>
         </Header>
-        <Content
-          style={{
-            margin: '16px',
-            padding: 16,
-            minHeight: 280,
-            background: colorBgContainer,
-            borderRadius: borderRadiusLG,
-          }}
-        >
+        <Content className="dtr-content">
           <Outlet />
         </Content>
       </Layout>

@@ -92,6 +92,7 @@ export default function Workbench() {
   const { threadId: routeThreadId } = useParams();
   const threadRef = useRef<HTMLDivElement>(null);
   const sendingRef = useRef(false);
+  const composingRef = useRef(false);
   const [messages, setMessages] = useState<ChatMessage[]>(loadMessages);
   const [draft, setDraft] = useState('');
   const [sending, setSending] = useState(false);
@@ -263,9 +264,8 @@ export default function Workbench() {
       </div>
       <div className="workbench-thread" ref={threadRef}>
         {messages.length === 0 ? (
-          <Typography.Paragraph type="secondary">
-            示例：eds-charts LineChart 的 yAxis 怎么配？ / TimeStone
-            page_view 必填字段？ / sessionId 录像黑屏如何查日志？
+          <Typography.Paragraph className="workbench-empty" type="secondary">
+            示例：eds-charts LineChart 的 yAxis 怎么配？ TimeStone page_view 必填字段？ sessionId 录像黑屏如何查日志？
           </Typography.Paragraph>
         ) : null}
         {messages.map((item) => {
@@ -317,11 +317,20 @@ export default function Workbench() {
           placeholder="自然语言提问（Enter 发送）"
           disabled={sending}
           onChange={(e) => setDraft(e.target.value)}
+          onCompositionStart={() => {
+            composingRef.current = true;
+          }}
+          onCompositionEnd={() => {
+            window.setTimeout(() => {
+              composingRef.current = false;
+            }, 0);
+          }}
           onPressEnter={(e) => {
-            if (!e.shiftKey) {
-              e.preventDefault();
-              send();
+            if (e.shiftKey || composingRef.current || e.nativeEvent.isComposing || e.keyCode === 229) {
+              return;
             }
+            e.preventDefault();
+            send();
           }}
         />
         <Button type="primary" loading={sending} onClick={send}>
