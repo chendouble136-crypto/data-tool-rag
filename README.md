@@ -1,8 +1,10 @@
-# Data Tool RAG
+<img width="1503" height="768" alt="image" src="https://github.com/user-attachments/assets/74620fb3-e196-41f8-a51e-e29be7d469ee" /># Data Tool RAG
 
 给 Data Product 前端工具做的知识库问答。一个项目一份文档、一份评测题和一份向量空间。业务同学用自然语言问接入和排障，回答要带上文档 `docId`。
 
 工具范围：TimeStone 埋点、Fullstack 录像回放、eds-charts 组件库。
+
+<img width="1503" height="768" alt="image" src="https://github.com/user-attachments/assets/9a0eaed0-9eda-402f-8531-bb1381cc0d95" />
 
 ## 架构
 
