@@ -1,10 +1,25 @@
-<img width="1503" height="768" alt="image" src="https://github.com/user-attachments/assets/74620fb3-e196-41f8-a51e-e29be7d469ee" /># Data Tool RAG
+# Data Tool RAG
 
 给 Data Product 前端工具做的知识库问答。一个项目一份文档、一份评测题和一份向量空间。业务同学用自然语言问接入和排障，回答要带上文档 `docId`。
 
 工具范围：TimeStone 埋点、Fullstack 录像回放、eds-charts 组件库。
 
-<img width="1503" height="768" alt="image" src="https://github.com/user-attachments/assets/9a0eaed0-9eda-402f-8531-bb1381cc0d95" />
+<img width="1502" height="754" alt="image" src="https://github.com/user-attachments/assets/97b4ecbc-e23b-481f-8cb1-efa0f07e3811" />
+
+
+<img width="1395" height="778" alt="image" src="https://github.com/user-attachments/assets/e3425c79-4202-462f-82cc-6cdbbaef283a" />
+
+
+<img width="1211" height="790" alt="image" src="https://github.com/user-attachments/assets/af985142-6286-4cc7-be57-a42c7e24c7c5" />
+
+
+<img width="1241" height="856" alt="image" src="https://github.com/user-attachments/assets/be1ef983-6b0e-47d4-98d9-a7c9d50b4eee" />
+
+
+<img width="1096" height="838" alt="image" src="https://github.com/user-attachments/assets/b0d37107-0e39-44fc-b17b-25fa74fb96ba" />
+
+
+
 
 ## 架构
 
